@@ -2,8 +2,8 @@
   "client.dll": {
     "dwActiveHudWeapon": 35791616,
     "dwEntitySystemPtr": 37439176,
-    "fnFindHudElement": 15208864,
-    "fnFrameStageNotify": 11959968,
+    "fnFindHudElement": 15208944,
+    "fnFrameStageNotify": 11960016,
     "fnRegenerateWeaponSkin": 8397360,
     "fnRegenerateWeaponSkins": 8397360,
     "fnSetMeshGroupMask": 11262960,
